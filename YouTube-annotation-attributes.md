@@ -1,0 +1,15 @@
+## YouTube annotation attributes
+
+\*Note: This is not a complete list
+
+**Types**: text, highlight, pause, branding
+
+**Styles**: popup, speech, highlightText, branding
+
+**Action Types**: openUrl, pause
+
+**Action Triggers**: click
+
+**Moving Region Types**: rect, anchored
+
+**Trigger States**: rollOver
