@@ -4,7 +4,7 @@
 
 **Types**: text, highlight, pause, branding
 
-**Styles**: popup, speech, highlightText, branding
+**Styles**: popup, speech, highlightText, anchored, branding
 
 **Action Types**: openUrl, pause
 
