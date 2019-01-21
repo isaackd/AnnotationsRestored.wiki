@@ -4,7 +4,9 @@
 
 **Types**: text, highlight, pause, branding
 
-**Styles**: popup, speech, highlightText, anchored, branding
+**Styles**: popup, speech, highlightText, anchored, branding, label
+
+**Effects**: bevel, dropshadow, textdropshadow, textglow
 
 **Action Types**: openUrl, pause
 
