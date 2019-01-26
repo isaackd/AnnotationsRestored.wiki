@@ -4,7 +4,7 @@
 
 **Types**: text, highlight, pause, branding
 
-**Styles**: popup, speech, highlightText, anchored, branding, label
+**Styles**: popup, speech, highlightText, anchored, branding, label [channel, cta, playlist, subscribe, title, video, website]
 
 **Effects**: bevel, dropshadow, textdropshadow, textglow
 
