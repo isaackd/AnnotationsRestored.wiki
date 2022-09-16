@@ -3,3 +3,5 @@
 * [Annotation Tetris](https://www.youtube.com/watch?v=eIIV6a2Pdh4)
 * [SomeGuy Automatic Mario](https://www.youtube.com/watch?v=F3DAMldVPrA&list=PL2401AA5ECDCE8BFC)
 * [Interactive Rock, Paper, Scissors](https://www.youtube.com/watch?v=xAGOKh0I56Q)
+* [BARACK PAPER SCISSORS](https://www.youtube.com/watch?v=l2mcdS6ioo8)
+* [First Collaborative Art Project using YouTube Annotations](https://www.youtube.com/watch?v=XwxBJEzgqWU)
